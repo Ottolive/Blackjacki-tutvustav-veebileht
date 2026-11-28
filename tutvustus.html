@@ -3,16 +3,340 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Blackjacki tutvustus</title>
+    <title>Blackjack - tutvustus ja reeglid</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Georgia&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/tutvustus.css">
 </head>
+
 <body>
-    <header>
-        <h1>Blackjacki tutvustus</h1>
-        <p>Blackjack, tuntud ka kui 21, on üks tuntumaid ja populaarsemaid kaardimänge 
-            maailmas. Seda mängitakse nii tavalistes kui ka veebikasiinodes. Mängu eesmärk 
-            on koguda kaartidega võimalikult palju punkte, saades võimalikult lähedale 
-            arvule 21, sellest üle minemata. 
-        </p>
+    <header class="tutvustus-header">
+        <nav class="peamenyy" aria-label="Peamenüü">
+            <a href="tutvustus.html" class="aktiivne">Tutvustus</a>
+            <a href="strateegiad.html">Strateegiad</a>
+            <a href="simulatsioon.html">Proovi ise</a>
+        </nav>
+        <div class="paise-sisu">
+            <p class="ylatekst">Tere tulemast Blackjacki tutvustavale lehele!</p>
+            <h1>BLACKJACK</h1>
+
+            <p class="paise-kirjeldus">
+                Tutvustame teile põnevat kaardimängu, mis on tuntud oma lihtsuse ja strateegilise sügavuse poolest.
+            </p>
+
+            <a href="#reeglid" class="kuldne-nupp">Õpi mängima</a>
+        </div>
+        <div class="paise-alaosa">
+            <span>ACE</span>
+            <span>•</span>
+            <span>STRATEEGIA</span>
+            <span>•</span>
+            <span>21</span>
+        </div>
     </header>
+
+    <main>
+        <section class="sissejuhatus sektsioon" id="tutvustus">
+            <div class="sektsiooni-pealkiri">
+                <span class="number">01</span>
+                <h2>Mis on Blackjack?</h2>
+            </div>
+            <div class="sissejuhatuse-sisu">
+                <div class="sissejuhatuse-tekst">
+                    <p>
+                        Blackjack, tuntud ka kui 21, on üks tuntumaid ja populaarsemaid kaardimänge 
+                        maailmas. Seda mängitakse nii traditsioonilistes kui ka veebikasiinodes.
+                    </p>
+                    <p>
+                        Mängu eesmärk on koguda kaartidega võimalikult palju punkte, jõudes võimalikult lähedale
+                        skoorile 21, ilma seda ületamata.
+                    </p>
+                    <p>
+                        Erinevalt paljudest teistest kaardimängudest, võistlevad osalejad diileriga,
+                        mitte omavahel.
+                    </p>
+                </div>
+                <div class="sissejuhatuse-pilt">
+                    <img src="img/kaardid/poti_ass.png"
+                     alt="Poti ass">
+                    <div class="pildi-allkiri">
+                    Äss võib Blackjackis väärt olla kas 1 või 11 punkti.
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="ajaloo-sektsioon sektsioon" id="ajalugu">
+            <div class="sektsiooni-pealkiri">
+                <span class="number">02</span>
+                <h2>Mängu ajalugu</h2>
+            </div>
+            <div class="ajalugu-sisu">
+                <div class="ajalugu-tekst">
+                    <p>
+                        Blackjacki ajalugu ulatub mitme sajandi taha, aga mängu
+                        täpne päritolu pole tänaseni kindlalt teada.
+                    </p>
+                    <p>
+                        Arvatakse, et mängu juured pärinevad 17. sajandi Prantsusmaalt.
+                        Seal mängiti sarnaste reeglitega kaardimängu nimega <em>Vingt-et-un</em>, 
+                        mis tähendab prantsuse keeles „kakskümmend üks“.
+                    </p>
+                    <p>
+                        Prantsusmaalt levis mäng üle Euroopa ning jõudis hiljem Ameerikasse. Seal 
+                        hakati mängu populaarsuse suurendamiseks pakkuma erinevaid boonuseid.
+                    </p>
+                    <p>
+                        Üks neist andis mängijale erilise väljamakse, kui talle jagati kätte 
+                        poti äss ja musta värvi poiss (Jack). Seda kombinatsiooni hakati nimetama Blackjackiks.
+                    </p>
+                    <p>
+                        Kuigi boonus pole tänapäevani endisel kujul säilinud, sai mäng just selle 
+                        boonuse järgi oma nime.
+                    </p>
+                </div>
+                <div class="ajaloo-fakt">
+                    <span class="fakti-number">21</span>
+                    <h3>Vingt-et-un</h3>
+                    <p>
+                        Prentsusekeelne nimetus, millest Blackjacki eelkäija oma nime sai.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="vaartused sektsioon" id="vaartused">
+            <div class="sektsiooni-pealkiri">
+                <span class="number">03</span>
+                <h2>Kaartide väärtused</h2>
+            </div>
+            <p class="sektsiooni-sissejuhatus">
+                Enne mängima asumist tuleb selgeks teha, kui palju punkte erinevad
+                kaardid annavad.
+            </p>
+            <div class="kaartide-ruudustik">
+                <article class="vaartuse-kaart">
+                    <div class="kaart-numbrid">
+                        <span>2-10</span>
+                    </div>
+                    <h3>Numbrikaardid</h3>
+                    <p>
+                        Kaardi väärtus on sama sellel oleva numbriga, kusjuures värvus pole oluline.
+                        Näiteks poti viie väärtus on viis punkti.
+                    </p>
+                    <strong>2-10 punkti</strong>
+                </article>
+                <article class="vaartuse-kaart">
+                    <div class="kaart-numbrid">
+                        <span>J Q K</span>
+                    </div>
+                    <h3>Pildikaardid</h3>
+                    <p>
+                        Poiss, emand ja kuningas on kõik väärt kümme punkti. Kaardi
+                        värv taaskord rolli ei mängi.
+                    </p>
+                    <strong>10 punkti</strong>
+                </article>
+                <article class="vaartuse-kaart ass-kaart">
+                    <div class="kaart-numbrid">
+                        <span>A</span>
+                    </div>
+                    <h3>Äss</h3>
+                    <p>
+                        Ässa väärtus sõltub mängija käest. See võib olla vastavalt kas üks või üksteist punkti.
+                        Ässa väärtus muutub automaatselt, sõltuvalt sellest, kumb variant aitab mängijal 
+                        vältida 21 punkti ületamist.
+                    </p>
+                    <strong>1 või 11 punkti</strong>
+                </article>
+            </div>
+        </section>
+
+        <section class="reeglid sektsioon" id="reeglid">
+            <div class="sektsiooni-pealkiri">
+                <span class="number">04</span>
+                <h2>Kuidas mäng käib?</h2>
+            </div>
+            <p class="sektsiooni-sissejuhatus">
+                Blackjacki mängitakse tavaliselt 1-8 standardse 52-kaardilise pakiga. Täpne 
+                pakkide arv sõltub kasiinost ja mängu variandist.
+            </p>
+            <div class="reeglite-loetelu">
+                <article class="reegli-samm">
+                    <span class="sammu-number">01</span>
+                    <div>
+                        <h3>Kaartide jagamine</h3>
+                        <p>
+                            Diiler jagab igale mängijale kaks kaarti ning võtab ka 
+                            endale kaks kaarti. Üks diileri kaartidest on avatud ja 
+                            teine peidetud, ehk ühe väärtust mängijad teavad, 
+                            teise oma mitte.  
+                        </p>
+                    </div>
+                </article>
+                <article class="reegli-samm">
+                    <span class="sammu-number">02</span>
+                    <div>
+                        <h3>Mängija valik</h3>
+                        <p>
+                            Mängija saab valida, kas võtta lisakaart(<em>Hit</em>) või 
+                            jääda olemasoleva punktisumma juurde (<em>Stand</em>).
+                        </p>
+                    </div>
+                </article>
+                <article class="reegli-samm">
+                    <span class="sammu-number">03</span>
+                    <div>
+                        <h3>Punktisumma arvutamine</h3>
+                        <p>
+                            Kui mängija punktisumma ületab 21, on ta koheselt kaotanud. 
+                            Seda olukorda nimetatakse <em>Bust</em>-iks. Kui summa jääb 
+                            alla 21, on järgmise mängija kord, kuni kõik mängijad on oma 
+                            käigu ära teinud.
+                        </p>
+                    </div>
+                </article>
+                <article class="reegli-samm">
+                    <span class="sammu-number">04</span>
+                    <div>
+                        <h3>Diileri käik</h3>
+                        <p>
+                            Kui kõik mängijad on oma käigu lõpetanud keerab diiler oma peidetud 
+                            kaardi ümber. Kui diileri punktisumma on alla 17, peab ta kaardi 
+                            juurde võtma <em>Hit</em>.
+                        </p>
+                        <p>
+                            Kui diileril on äss ja kuus, nimetatakse seda <em>soft 17</em>-ks. 
+                            Olenevalt lauareeglitest, peab diiler kas kaardi juurde võtma, või 
+                            on ka diileri kord läbi.
+                        </p>
+                    </div>
+                </article>
+                <article class="reegli-samm">
+                    <span class="sammu-number">05</span>
+                    <div>
+                        <h3>Võitja selgitamine</h3>
+                        <p>
+                            Kui diileri punktisumma ületab 21, võidavad kõik mängijad, 
+                            kes pole ise üle 21 läinud. Kui nii mängija kui ka diileri 
+                            punktisumma on alla kahekümneühe, võrreldakse punktisummasid.
+                            Kummal on suurem summa võidab.
+                        </p>
+                    </div>
+                </article>
+                <article class="reegli-samm">
+                    <span class="sammu-number">06</span>
+                    <div>
+                        <h3>Võidud</h3>
+                        <p>
+                            Võidu korral saab mängija tagasi oma algse panuse ja tavaliselt 
+                            sama suure summa lisaks. Kaotuse korral kaotab mängija panuse. 
+                            Viigi ehk <em>Push</em>-i korral tagastatakse panus mängijale.
+                        </p>
+                    </div>
+                </article>
+            </div>
+            <div class="cutcard-info">
+                <div class="cutcard-symbol">✦</div>
+                <div>
+                    <h3>Mis on cut card?</h3>
+                    <p>
+                        Cut card on spetsiaalne plastikkaart, mille abil määratakse 
+                        koht kaardipakis, kus kaartide jagamine lõpetatakse. Pärast 
+                        selle pakist tõmbamist, mängitakse mängukord lõpuni ja kaardid 
+                        segatakse uuesti.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section class="erireeglid sektsioon" id="erireeglid">
+            <div class="sektsiooni-pealkiri">
+                <span class="number">05</span>
+                <h2>Erireeglid ja lisavõimalused</h2>
+            </div>
+            <p class="sektsiooni-sissejuhatus">
+                Lisaks tavalistele reeglitele on Blackjackis mitmeid lisavõimalusi, 
+                mis muudavad mängu mitmekesisemaks.
+            </p>
+            <div class="erireeglite-ruudustik">
+                <article class="erireegli-kaart">
+                    <span class="erireegli-symbol">A + K</span>
+                    <h3>Blackjack</h3>
+                    <p>
+                        Blackjack tähendab kahe esimese kaardiga saadud 21 punkti. 
+                        Selleks peab mängijal olema äss ja ükskõik milline kümne 
+                        punktiväärtusega kaart.
+                    </p>
+                    <p>
+                        Kui diileril Blackjacki pole, võidab mängija tavaliselt erilise 
+                        väljamaksega, enamasti suhtes 3:2, ehk lisaks tavavõidule veel 
+                        pool algsest panusest.
+                    </p>
+                </article>
+                <article class="erireegli-kaart">
+                    <span class="erireegli-symbol">½</span>
+                    <h3>Kindlustus (Insurance)</h3>
+                    <p>
+                        Kindlustust pakutakse siis, kui diileri avatud kaart on äss. 
+                        Mängijale pakutakse võimalust, teha lisapanus sellele, et diileril 
+                        on Blackjack.
+                    </p>
+                    <p>
+                        Kui diileril on Blackjack, makstakse kindlustus tavaliselt välja suhtes 2:1, 
+                        ehk kuigi oma algse panuse mängija kaotab, teeb ta selle kindlustusega 
+                        tasa. Kui diileril Blackjacki pole, kaotab mängija lisapanuse.
+                    </p>
+                </article>
+                <article class="erireegli-kaart">
+                    <span class="erireegli-symbol">x2</span>
+                    <h3>Duubeldamine (Double down)</h3>
+                    <p>
+                        Mängija saab pärast kahe esimese kaardi saamist oma algset panust 
+                        kahekordistada. Seejärel saab ta ainult ühe lisakaardi ja ta käik lõpeb.
+                    </p>
+                </article>
+                <article class="erireegli-kaart">
+                    <span class="erireegli-symbol">Ⅱ</span>
+                    <h3>Lahutamine (Split)</h3>
+                    <p>
+                        Kui mängija saab kaks sama väärtusega kaarti, võib ta need lahutada 
+                        kaheks eraldi käeks.
+                    </p>
+                    <p>
+                        Selleks tuleb teha teise käe jaoks algse panusega võrdne lisapanus. 
+                        Edasi mängib mängija mõlema käega eraldi, tavapärasel moel.
+                    </p>
+                </article>
+            </div>
+            <p class="reeglite-tahelepanu">
+                Tähelepanu! Blackjacki täpsed reeglid ja väljamaksed võivad
+                sõltuvalt lauareeglitest ja kasiinost erineda.
+            </p>
+        </section>
+
+        <section class="edasi-sektsioon">
+            <h2>Järgmine samm</h2>
+            <p>
+                Nüüd, kui tunned Blackjacki põhireegleid, on aeg õppida mängima 
+                targemalt ja proovida oma õnne simulatsioonis.
+            </p>
+            <div class="edasi-nupud">
+                <a href="strateegiad.html" class="kuldne-nupp">
+                    Tutvu strateegiatega
+                </a>
+                <a href="simulatsioon.html" class="piirjoonega-nupp">
+                    Proovi ise mängida
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="jalus">
+        <p>BLACKJACK - 21 punkti</p>
+        <a href="#">Tagasi üles</a>
+    </footer>
 </body>
 </html>
