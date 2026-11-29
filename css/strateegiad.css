@@ -63,6 +63,8 @@ section img {
     margin: 25px auto;
     border: 2px solid #c9a33b;
     border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.5);
+    filter: brightness(0.9);
 }
 
 /* nupud */
